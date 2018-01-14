@@ -17,6 +17,8 @@ Welcome to the test wiki!
 			<h4>Experience</h4>
 			<p>Junior Developer, Software Company (2010 - Present)</p>
 			<ul>
+***
+
 				<li>Designed and implemented end-user features for Flagship Product</li>
 				<li>Wrote third-party JavaScript and Ruby libraries</li>
 			</ul>
